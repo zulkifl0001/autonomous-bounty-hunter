@@ -1,0 +1,22 @@
+# Secrets & environment
+.env
+.env.*
+!.env.example
+
+# Local SQLite database & state
+data/*.db
+data/*.db-*
+
+# Ephemeral sandbox workdirs & staged third-party patches
+sandbox_runs/
+staged_prs/
+
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/

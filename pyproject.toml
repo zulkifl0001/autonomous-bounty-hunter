@@ -1,0 +1,10 @@
+[project]
+name = "bounty-hunter"
+version = "0.1.0"
+description = "Phase 1 Autonomous Open-Source Bounty Hunter toolkit"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+addopts = "-q"

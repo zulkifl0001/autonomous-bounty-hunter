@@ -1,0 +1,112 @@
+autonomy:
+  graduated_human_approvals_required: 2
+
+limits:
+  max_concurrent_bounties: 2
+  max_prs_per_24h: 0
+
+circuit_breaker:
+  max_consecutive_rejections: 3
+
+schedule:
+  cadence_minutes: 60
+
+platforms:
+  phase1:
+    - algora
+    - polar
+    - opire
+    - bountyhub
+    - devpool
+    - expensify
+    - paraspell
+    - issuehunt
+    - onlydust
+    - github_bounty
+  phase2:
+    - superteam
+    - dework
+
+crypto_usd_estimates:
+  USDC: 1.0
+  USDT: 1.0
+  DAI: 1.0
+  USD: 1.0
+  ETH: 2500.0
+  SOL: 150.0
+  STRK: 0.5
+
+sandbox:
+  memory_limit: "4g"
+  cpu_limit: "2"
+  pids_limit: 256
+  clone_timeout_sec: 180
+  install_timeout_sec: 600
+  test_timeout_sec: 300
+
+algora_watchlist_orgs:
+  - calcom
+  - zio
+  - triggerdotdev
+  - twentyhq
+  - remotion-dev
+  - golemcloud
+  - coollabsio
+
+filtering:
+  min_payout_usd: 25.0
+  max_comments_swarm_magnet: 50
+  max_competing_prs: 2
+  fixed_payout_platforms:
+    - algora
+    - opire
+    - bountyhub
+    - polar
+    - devpool
+    - expensify
+    - paraspell
+  fixed_payout_priority_boost: 1.35
+  excluded_repos:
+    - UnsafeLabs/*
+    - ClankerNation/*
+    - SecureBananaLabs/*
+    - IES-BoilerRoom/*
+    - zhangjiayang6835-cyber/bounty-plaza
+    - Ikalus1988/MisakaNet
+    - relayhop/sn-monetization-runtime
+    - alfrexo95/bounty-bot
+    - FuRongJun-1999/dsh-bounty
+    - Fishers-Founders-United/Swapatron5000
+    - incidere/*
+    - madin-ll/bounty-pipeline-e2e-verify
+    - EliCunninghamDev/haiku-core
+    - alwaystrueio/devx-bounties
+    - SPLURT-Station/*
+    - bad-antics/lateralus-lang
+    - PhanKhoa95/oss-bot-trap-benchmark
+    - tine1117/oss-hunter-livefire
+    - coollabsio/coolify
+    - auscaster/frantic-board
+    - Scottcjn/rustchain-bounties
+    - odiseo159-beep/mergit-demo
+    - amiller/bounty-arcade
+    - tradermarketcap/tradermarketcap-open
+    - rodrigompy/bugb
+    - flowese/UdioWrapper
+    - fluxerapp/fluxer-meta
+    - 192600/fishwww
+    - WholeTroutMedia/*
+    - s6pa1rta3n-lab/*
+    - kwesigaamon8-web/*
+    - dsfwmmy/*
+    - ubiquity/*
+    - ubiquity-os/*
+    - ubiquity-os-marketplace/*
+    - Aur-Dev-re/*
+    - freedom-winds/*
+    - Saidur-droid/*
+    - Ayush441-python/AUREN
+    - EquinoxCore-Foundation/*
+    - paraloom-labs/*
+    - Circadian-agent/*
+    - hanzoai/*
